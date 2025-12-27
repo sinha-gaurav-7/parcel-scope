@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2020", // Use modern JavaScript features
+    "module": "commonjs", // Node.js module system
+    "lib": [
+      "ES2020"
+    ], // Available JavaScript APIs
+    "outDir": "./dist", // Compiled .js files go here
+    "rootDir": "./src", // Source .ts files are here
+    "strict": true, // Enable all strict type checking
+    "esModuleInterop": true, // Better imports (import express from 'express')
+    "skipLibCheck": true, // Skip type checking of .d.ts files (faster)
+    "forceConsistentCasingInFileNames": true, // Catch filename case issues
+    "resolveJsonModule": true, // Can import .json files
+    "moduleResolution": "node" // Resolve modules like Node.js does
+  },
+  "include": [
+    "src/**/*"
+  ], // Compile all .ts files in src/
+  "exclude": [
+    "node_modules"
+  ] // Don't compile dependencies
+}
